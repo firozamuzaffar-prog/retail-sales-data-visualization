@@ -24,21 +24,22 @@ The main objective is to transform raw data into meaningful visualizations and b
 The dataset contains retail transaction information, including product categories, sub-categories, sales, profit, discounts, dates, and regions.
 
 ## Data Visualizations
+## Visualizations
 
 ### 1. Sales by Product Category
-![Total Sales by Product Category](images/Total Sales by Product Category.png)
+![Sales by Product Category](images/Total%20Sales%20by%20Product%20Category.png)
 
 ### 2. Monthly Sales Trend
-![Monthly Sales Trend](images/monthly_sales_trend.png)
+![Monthly Sales Trend](images/Monthly%20Sales%20Trend.png)
 
 ### 3. Profit by Region
-![Profit by Region](images/profit_by_region.png)
+![Profit by Region](images/Total%20Profit%20by%20Region.png)
 
 ### 4. Sales Distribution
-![Sales Distribution](images/sales_distribution.png)
+![Sales Distribution](images/Distribution%20of%20Sales.png)
 
 ### 5. Discount vs. Profit
-![Discount vs Profit](images/discount_vs_profit.png)
+![Discount vs Profit](images/Discount%20vs%20Profit.png)
 
 ## Key Findings
 - Technology generated the highest category sales, approximately $836,154.
