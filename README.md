@@ -26,7 +26,7 @@ The dataset contains retail transaction information, including product categorie
 ## Data Visualizations
 
 ### 1. Sales by Product Category
-![Sales by Category](images/sales_by_category.png)
+![Total Sales by Product Category](images/Total Sales by Product Category.png)
 
 ### 2. Monthly Sales Trend
 ![Monthly Sales Trend](images/monthly_sales_trend.png)
